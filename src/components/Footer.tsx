@@ -8,7 +8,17 @@ const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="relative bg-[#0A1110] text-white border-t border-white/5 py-12 px-8 select-none z-40">
+    <footer className="relative bg-[#0A1110] text-white border-t border-[#E5C178]/25 py-12 px-8 select-none z-40 overflow-hidden">
+      {/* Subtle Festive Fairy Lights along top edge */}
+      <div aria-hidden="true" className="pointer-events-none absolute top-0 inset-x-0 flex justify-around px-4">
+        {Array.from({ length: 14 }).map((_, i) => (
+          <span
+            key={i}
+            className="h-1.5 w-1.5 rounded-full bg-[#E5C178] shadow-[0_0_8px_2px_rgba(229,193,120,0.65)] animate-pulse"
+            style={{ animationDelay: `${(i % 4) * 0.45}s` }}
+          />
+        ))}
+      </div>
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center md:items-start justify-between gap-8 mb-12">
         {/* Left: Branding & Description */}
         <div className="flex flex-col items-center md:items-start text-center md:text-left shrink-0">
@@ -18,6 +28,9 @@ const Footer: React.FC = () => {
           <Text variant="white" size="sm" className="opacity-70">
             Bespoke curations for Indian travelers visiting Vietnam.
           </Text>
+          <p className="mt-2 text-xs text-[#E5C178]/90 font-medium">
+            🎄 Wishing you a magical Christmas &amp; New Year from Ho Chi Minh City.
+          </p>
         </div>
 
         {/* Center: Small Compact Presence Stack (Vietnam & India side-by-side, Social underneath) */}

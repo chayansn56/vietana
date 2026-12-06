@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
+import SantaSleigh from './SantaSleigh';
 import { HERO_SLIDES } from '../data/siteContent';
 import { WHATSAPP_NUMBERS, buildWhatsAppLink, WHATSAPP_DEFAULT } from '../utils/whatsapp';
 import { useTranslation } from '../contexts/LanguageContext';
@@ -273,6 +274,7 @@ const Hero: React.FC<HeroProps> = ({ onOpenMagic }) => {
       
       {/* Soft Vignette Overlay: Light and airy */}
       <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-transparent to-black/45 pointer-events-none z-10" />
+      <SantaSleigh />
       <Container className="relative z-20 w-full max-w-6xl px-4 sm:px-10 flex flex-col items-start text-left pt-[96px] sm:pt-[130px] md:pt-[160px] pb-16 sm:pb-6">
         
         {/* Welcome brand message block */}
@@ -288,6 +290,19 @@ const Hero: React.FC<HeroProps> = ({ onOpenMagic }) => {
             <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 px-3 py-0.5 text-[11px] sm:text-xs font-medium text-white/95 tracking-wide drop-shadow-sm">
               🎄 Merry Christmas &amp; Warm Holiday Wishes
             </span>
+            {(() => {
+              const now = new Date();
+              const xmas = new Date(now.getFullYear(), 11, 25);
+              const diffDays = Math.ceil((xmas.getTime() - now.getTime()) / (1000 * 60 * 60 * 24));
+              if (diffDays > 0 && diffDays <= 30) {
+                return (
+                  <span className="inline-flex items-center rounded-full bg-[#C5A059]/25 backdrop-blur-md border border-[#E5C178]/40 px-2.5 py-0.5 text-[11px] font-semibold text-[#FBF9F5] tracking-wide">
+                    {diffDays} {diffDays === 1 ? 'Day' : 'Days'} to Christmas
+                  </span>
+                );
+              }
+              return null;
+            })()}
           </div>
 
           <Heading 
