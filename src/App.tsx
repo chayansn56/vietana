@@ -6,6 +6,7 @@ import { useTranslation } from './contexts/LanguageContext';
 import Navbar from './components/Navbar';
 import FestiveSnow from './components/FestiveSnow';
 import SparkleCursor from './components/SparkleCursor';
+import SantaSleigh from './components/SantaSleigh';
 import Hero from './components/Hero';
 import Footer from './components/Footer';
 import InquiryForm from './components/InquiryForm';
@@ -439,6 +440,7 @@ export default function App() {
         <SEO />
         <FestiveSnow />
       <SparkleCursor />
+      <SantaSleigh />
       <Navbar 
           scrolled={true}
           mobileMenuOpen={mobileMenuOpen} 
@@ -465,6 +467,7 @@ export default function App() {
         <SEO />
         <FestiveSnow />
       <SparkleCursor />
+      <SantaSleigh />
       <Navbar 
           scrolled={true}
           mobileMenuOpen={mobileMenuOpen} 
@@ -503,6 +506,7 @@ export default function App() {
         <SEO />
         <FestiveSnow />
       <SparkleCursor />
+      <SantaSleigh />
       <Navbar 
           scrolled={true}
           mobileMenuOpen={mobileMenuOpen} 
@@ -548,6 +552,7 @@ export default function App() {
         <SEO />
         <FestiveSnow />
       <SparkleCursor />
+      <SantaSleigh />
       <Navbar 
           scrolled={true}
           mobileMenuOpen={mobileMenuOpen} 
@@ -587,6 +592,7 @@ export default function App() {
         />
         <FestiveSnow />
       <SparkleCursor />
+      <SantaSleigh />
       <Navbar 
           scrolled={true}
           mobileMenuOpen={mobileMenuOpen} 
@@ -623,6 +629,7 @@ export default function App() {
         <SEO />
         <FestiveSnow />
       <SparkleCursor />
+      <SantaSleigh />
       <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
         <main className="pt-24 flex-1">
           <Suspense fallback={<div className="text-center py-20">Loading...</div>}>
@@ -640,6 +647,7 @@ export default function App() {
         <SEO />
         <FestiveSnow />
       <SparkleCursor />
+      <SantaSleigh />
       <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
         <main className="pt-24 flex-1 bg-white">
           <Suspense fallback={<div className="text-center py-20">Loading...</div>}>
@@ -657,6 +665,7 @@ export default function App() {
         <SEO />
         <FestiveSnow />
       <SparkleCursor />
+      <SantaSleigh />
       <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
         <main className="pt-24 flex-1">
           <Suspense fallback={<div className="text-center py-20 text-gray-500 font-light">Loading...</div>}>
@@ -674,6 +683,7 @@ export default function App() {
         <SEO />
         <FestiveSnow />
       <SparkleCursor />
+      <SantaSleigh />
       <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
         <main className="pt-24 flex-1">
           <Suspense fallback={<div className="text-center py-20 text-gray-500 font-light">Loading about portal...</div>}>
@@ -691,6 +701,7 @@ export default function App() {
         <SEO />
         <FestiveSnow />
       <SparkleCursor />
+      <SantaSleigh />
       <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
         <main className="pt-24 flex-1">
           <Suspense fallback={<div className="text-center py-20 text-gray-500 font-light">Loading contact portal...</div>}>
@@ -708,6 +719,7 @@ export default function App() {
         <SEO />
         <FestiveSnow />
       <SparkleCursor />
+      <SantaSleigh />
       <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
         <main className="pt-24 flex-1">
           <Suspense fallback={<div className="text-center py-20">Loading...</div>}>
@@ -742,6 +754,7 @@ export default function App() {
 
       <FestiveSnow />
       <SparkleCursor />
+      <SantaSleigh />
       <Navbar
         scrolled={isScrolled}
         mobileMenuOpen={mobileMenuOpen} 

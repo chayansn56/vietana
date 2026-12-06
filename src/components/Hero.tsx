@@ -1,5 +1,4 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
-import SantaSleigh from './SantaSleigh';
 import { HERO_SLIDES } from '../data/siteContent';
 import { WHATSAPP_NUMBERS, buildWhatsAppLink, WHATSAPP_DEFAULT } from '../utils/whatsapp';
 import { useTranslation } from '../contexts/LanguageContext';
@@ -274,7 +273,6 @@ const Hero: React.FC<HeroProps> = ({ onOpenMagic }) => {
       
       {/* Soft Vignette Overlay: Light and airy */}
       <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-transparent to-black/45 pointer-events-none z-10" />
-      <SantaSleigh />
       <Container className="relative z-20 w-full max-w-6xl px-4 sm:px-10 flex flex-col items-start text-left pt-[96px] sm:pt-[130px] md:pt-[160px] pb-16 sm:pb-6">
         
         {/* Welcome brand message block */}

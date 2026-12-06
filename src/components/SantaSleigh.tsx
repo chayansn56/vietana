@@ -5,7 +5,7 @@ export default function SantaSleigh() {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none absolute inset-x-0 top-16 sm:top-20 z-10 overflow-hidden h-24"
+      className="pointer-events-none fixed inset-x-0 top-16 sm:top-20 z-40 overflow-hidden h-24"
     >
       <motion.div
         initial={{ x: '-220px', y: 12, opacity: 0 }}
