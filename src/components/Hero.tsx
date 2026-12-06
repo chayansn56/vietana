@@ -278,12 +278,17 @@ const Hero: React.FC<HeroProps> = ({ onOpenMagic }) => {
         {/* Welcome brand message block */}
         <div className="max-w-3xl flex flex-col items-start text-white mb-4 sm:mb-6">
 
-          <span 
-            translate="no"
-            className="text-xs font-bold tracking-[0.25em] text-[#3B71CA] uppercase mb-2 sm:mb-3 drop-shadow-sm font-mono block notranslate"
-          >
-            VIETANA
-          </span>
+          <div className="flex flex-wrap items-center gap-3 mb-2 sm:mb-3">
+            <span 
+              translate="no"
+              className="text-xs font-bold tracking-[0.25em] text-[#3B71CA] uppercase drop-shadow-sm font-mono block notranslate"
+            >
+              VIETANA
+            </span>
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 px-3 py-0.5 text-[11px] sm:text-xs font-medium text-white/95 tracking-wide drop-shadow-sm">
+              🎄 Merry Christmas &amp; Warm Holiday Wishes
+            </span>
+          </div>
 
           <Heading 
             as="h1" 
