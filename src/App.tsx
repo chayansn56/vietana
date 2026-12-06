@@ -4,6 +4,7 @@ import { useTranslation } from './contexts/LanguageContext';
 
 // Standard Components (Top of the page)
 import Navbar from './components/Navbar';
+import FestiveBanner from './components/FestiveBanner';
 import Hero from './components/Hero';
 import Footer from './components/Footer';
 import InquiryForm from './components/InquiryForm';
@@ -435,7 +436,8 @@ export default function App() {
     return (
       <div className="min-h-screen bg-[#FAF8F3] dark:bg-[#111615] text-[#12302B] dark:text-white flex flex-col selection:bg-brand-gold selection:text-black">
         <SEO />
-        <Navbar 
+        <FestiveBanner onPlanFestiveTrip={() => openPlanner()} />
+      <Navbar 
           scrolled={true}
           mobileMenuOpen={mobileMenuOpen} 
           setMobileMenuOpen={setMobileMenuOpen} 
@@ -459,7 +461,8 @@ export default function App() {
     return (
       <div className="min-h-screen bg-[#FAF8F3] dark:bg-[#111615] text-[#12302B] dark:text-white flex flex-col selection:bg-brand-gold selection:text-black">
         <SEO />
-        <Navbar 
+        <FestiveBanner onPlanFestiveTrip={() => openPlanner()} />
+      <Navbar 
           scrolled={true}
           mobileMenuOpen={mobileMenuOpen} 
           setMobileMenuOpen={setMobileMenuOpen} 
@@ -495,7 +498,8 @@ export default function App() {
     return (
       <div className="min-h-screen bg-[#FAF8F3] dark:bg-[#111615] text-[#12302B] dark:text-white flex flex-col selection:bg-brand-gold selection:text-black">
         <SEO />
-        <Navbar 
+        <FestiveBanner onPlanFestiveTrip={() => openPlanner()} />
+      <Navbar 
           scrolled={true}
           mobileMenuOpen={mobileMenuOpen} 
           setMobileMenuOpen={setMobileMenuOpen} 
@@ -538,7 +542,8 @@ export default function App() {
     return (
       <div className="min-h-screen bg-[#FAF8F3] dark:bg-[#111615] text-[#12302B] dark:text-white flex flex-col selection:bg-brand-gold selection:text-black">
         <SEO />
-        <Navbar 
+        <FestiveBanner onPlanFestiveTrip={() => openPlanner()} />
+      <Navbar 
           scrolled={true}
           mobileMenuOpen={mobileMenuOpen} 
           setMobileMenuOpen={setMobileMenuOpen} 
@@ -575,7 +580,8 @@ export default function App() {
           title="Vietnam Tours & Experiences | VIETANA Concierge"
           description="Authentic day tours, UNESCO cruises, and transfers across Vietnam with verified English-speaking guides and local operator pricing."
         />
-        <Navbar 
+        <FestiveBanner onPlanFestiveTrip={() => openPlanner()} />
+      <Navbar 
           scrolled={true}
           mobileMenuOpen={mobileMenuOpen} 
           setMobileMenuOpen={setMobileMenuOpen} 
@@ -609,7 +615,8 @@ export default function App() {
     return (
       <div className="min-h-screen bg-[#FAF8F3] dark:bg-[#111615] text-[#12302B] dark:text-white flex flex-col selection:bg-brand-gold selection:text-black">
         <SEO />
-        <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
+        <FestiveBanner onPlanFestiveTrip={() => openPlanner()} />
+      <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
         <main className="pt-24 flex-1">
           <Suspense fallback={<div className="text-center py-20">Loading...</div>}>
             <Destinations />
@@ -624,7 +631,8 @@ export default function App() {
     return (
       <div className="min-h-screen bg-[#FAF8F3] dark:bg-[#111615] text-[#12302B] dark:text-white flex flex-col selection:bg-brand-gold selection:text-black">
         <SEO />
-        <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
+        <FestiveBanner onPlanFestiveTrip={() => openPlanner()} />
+      <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
         <main className="pt-24 flex-1 bg-white">
           <Suspense fallback={<div className="text-center py-20">Loading...</div>}>
             <Services limit={100} />
@@ -639,7 +647,8 @@ export default function App() {
     return (
       <div className="min-h-screen bg-[#FAF8F3] dark:bg-[#111615] text-[#12302B] dark:text-white flex flex-col selection:bg-brand-gold selection:text-black">
         <SEO />
-        <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
+        <FestiveBanner onPlanFestiveTrip={() => openPlanner()} />
+      <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
         <main className="pt-24 flex-1">
           <Suspense fallback={<div className="text-center py-20 text-gray-500 font-light">Loading...</div>}>
             <About onOpenBuilder={() => setIsBuilderOpen(true)} />
@@ -654,7 +663,8 @@ export default function App() {
     return (
       <div className="min-h-screen bg-white flex flex-col selection:bg-brand-gold selection:text-black">
         <SEO />
-        <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
+        <FestiveBanner onPlanFestiveTrip={() => openPlanner()} />
+      <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
         <main className="pt-24 flex-1">
           <Suspense fallback={<div className="text-center py-20 text-gray-500 font-light">Loading about portal...</div>}>
             <Team />
@@ -669,7 +679,8 @@ export default function App() {
     return (
       <div className="min-h-screen bg-[#FAF8F3] dark:bg-[#111615] text-[#12302B] dark:text-white flex flex-col selection:bg-brand-gold selection:text-black">
         <SEO />
-        <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
+        <FestiveBanner onPlanFestiveTrip={() => openPlanner()} />
+      <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
         <main className="pt-24 flex-1">
           <Suspense fallback={<div className="text-center py-20 text-gray-500 font-light">Loading contact portal...</div>}>
             <Contact />
@@ -684,7 +695,8 @@ export default function App() {
     return (
       <div className="min-h-screen bg-[#FAF8F3] dark:bg-[#111615] text-[#12302B] dark:text-white flex flex-col selection:bg-brand-gold selection:text-black">
         <SEO />
-        <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
+        <FestiveBanner onPlanFestiveTrip={() => openPlanner()} />
+      <Navbar scrolled={true} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} onOpenPlanner={() => openPlanner()} onOpenExperiences={() => handlePortalNavigate('experiences')} onOpenMapCurtain={() => setIsMapOpen(true)} onOpenFlightSearch={() => setIsFlightSearchOpen(true)} onOpenLogin={() => setIsLoginOpen(true)} />
         <main className="pt-24 flex-1">
           <Suspense fallback={<div className="text-center py-20">Loading...</div>}>
             <Journal />
@@ -716,6 +728,7 @@ export default function App() {
         />
       )}
 
+      <FestiveBanner onPlanFestiveTrip={() => openPlanner()} />
       <Navbar
         scrolled={isScrolled}
         mobileMenuOpen={mobileMenuOpen} 
