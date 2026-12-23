@@ -28,6 +28,7 @@ import HowItWorks from './components/HowItWorks';
 import CompactTrustProof from './components/CompactTrustProof';
 import ExperiencesPreview from './components/ExperiencesPreview';
 import WhyVietana from './components/WhyVietana';
+import Vietnam2027Toolkit from './components/Vietnam2027Toolkit';
 
 // Hooks
 import { useScroll } from './hooks/useScroll';
@@ -776,6 +777,7 @@ export default function App() {
           />
           <ExperiencesPreview onOpenExperiences={() => handlePortalNavigate('experiences' as any)} />
           <WhyVietana />
+          <Vietnam2027Toolkit />
           <InquiryForm />
         </Suspense>
       </main>
