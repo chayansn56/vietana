@@ -1,0 +1,507 @@
+[
+  {
+    "id": "benaras",
+    "name": "Benaras Indian Restaurant & Club",
+    "type": "restaurant",
+    "city": "Ho Chi Minh City",
+    "cuisine": "North & South Indian",
+    "price_range": "$$$",
+    "rating": 4.7,
+    "description": "A premium, upscale venue serving authentic Indian recipes and signature cocktails.",
+    "vietana_notes": "Excellent premium dining setting suited for group events and luxury travelers. Highly recommended.",
+    "tags": [
+      "Vegetarian Friendly",
+      "Cocktail Bar",
+      "Luxury Setting"
+    ],
+    "suitable_for": [
+      "Groups",
+      "Couples",
+      "Corporate Meetings"
+    ],
+    "google_maps_url": "https://maps.google.com/?q=Benaras+Indian+Restaurant+Ho+Chi+Minh"
+  },
+  {
+    "id": "tandoor",
+    "name": "Tandoor Indian Cuisine",
+    "type": "restaurant",
+    "city": "Ho Chi Minh City",
+    "cuisine": "North Indian & Kebabs",
+    "price_range": "$$$",
+    "rating": 4.7,
+    "description": "An award-winning fine dining restaurant serving exquisite kebabs and tandoori specials.",
+    "vietana_notes": "Elegant ambience on Ngo Duc Ke. Their butter chicken and mutton seekh kebabs are legendary.",
+    "tags": [
+      "Fine Dining",
+      "Halal Friendly",
+      "Award Winner"
+    ],
+    "suitable_for": [
+      "Couples",
+      "Corporate Dinner",
+      "Gourmet Lovers"
+    ],
+    "google_maps_url": "https://maps.google.com/?q=Tandoor+Indian+Cuisine+Saigon"
+  },
+  {
+    "id": "dahi-handi",
+    "name": "Dahi Handi Restaurant",
+    "type": "restaurant",
+    "city": "Ho Chi Minh City",
+    "cuisine": "North & South Indian (Thalis)",
+    "price_range": "$$",
+    "rating": 4.5,
+    "description": "Known for traditional thalis and street food snacks near Ben Thanh Market.",
+    "vietana_notes": "Their lunch thali is one of the most authentic and affordable comfort meals in the city.",
+    "tags": [
+      "Vegetarian Friendly",
+      "Thali Special",
+      "Casual"
+    ],
+    "suitable_for": [
+      "Solo Travelers",
+      "Family",
+      "Budget Travelers"
+    ],
+    "google_maps_url": "https://maps.google.com/?q=Dahi+Handi+Restaurant+Saigon"
+  },
+  {
+    "id": "natraj",
+    "name": "Natraj Indian Cuisine",
+    "type": "restaurant",
+    "city": "Ho Chi Minh City",
+    "cuisine": "North Indian",
+    "price_range": "$$",
+    "rating": 4.4,
+    "description": "Cozy, traditional eatery offering comfort North Indian food in the heart of Dist 1.",
+    "vietana_notes": "Conveniently located near Bui Thi Xuan, known for its hearty curries and garlic naan.",
+    "tags": [
+      "Family Friendly",
+      "Authentic",
+      "Casual Dining"
+    ],
+    "suitable_for": [
+      "Family",
+      "Solo Travelers",
+      "Groups"
+    ],
+    "google_maps_url": "https://maps.google.com/?q=Natraj+Indian+Cuisine+Ho+Chi+Minh"
+  },
+  {
+    "id": "pranam-bharat",
+    "name": "Pranam Bharat Restaurant",
+    "type": "restaurant",
+    "city": "Ho Chi Minh City",
+    "cuisine": "North Indian Classics",
+    "price_range": "$$",
+    "rating": 4.6,
+    "description": "Spacious dining spot in Thao Dien catering to rich curries and oven-fresh tandoori breads.",
+    "vietana_notes": "Great vegetarian variety. Popular among expats in the District 2 enclave.",
+    "tags": [
+      "Vegetarian Friendly",
+      "Spacious",
+      "Outdoor Seating"
+    ],
+    "suitable_for": [
+      "Family",
+      "Groups",
+      "Expats"
+    ],
+    "google_maps_url": "https://maps.google.com/?q=Pranam+Bharat+Restaurant+Saigon"
+  },
+  {
+    "id": "tanishq",
+    "name": "Tanishq Pure Veg Restaurant",
+    "type": "restaurant",
+    "city": "Ho Chi Minh City",
+    "cuisine": "Pure Vegetarian & Jain",
+    "price_range": "$$",
+    "rating": 4.8,
+    "description": "A strictly vegetarian kitchen serving pure veg and Jain customizations.",
+    "vietana_notes": "The absolute best choice for travelers with strict dietary rules. Conveniently located near Ben Thanh.",
+    "tags": [
+      "Pure Vegetarian",
+      "Jain Food Available",
+      "Gluten Free Options"
+    ],
+    "suitable_for": [
+      "Pure Vegetarians",
+      "Families",
+      "Elderly Travelers"
+    ],
+    "google_maps_url": "https://maps.google.com/?q=Tanishq+Pure+Veg+Restaurant+Saigon"
+  },
+  {
+    "id": "sagar",
+    "name": "Sagar Indian Cuisine",
+    "type": "restaurant",
+    "city": "Da Lat",
+    "cuisine": "North Indian Comfort",
+    "price_range": "$$",
+    "rating": 4.5,
+    "description": "Warm, cozy diner in the cool mountains of Da Lat serving piping hot curries.",
+    "vietana_notes": "Perfect stop to enjoy hot tea and delicious curry in the chilly Da Lat weather.",
+    "tags": [
+      "Cozy Ambience",
+      "Warm Staff",
+      "Comfort Food"
+    ],
+    "suitable_for": [
+      "Family",
+      "Couples",
+      "Mountain Trekkers"
+    ],
+    "google_maps_url": "https://maps.google.com/?q=Sagar+Indian+Cuisine+Dalat"
+  },
+  {
+    "id": "indiagate",
+    "name": "IndiaGate Indian Restaurant",
+    "type": "restaurant",
+    "city": "Da Lat",
+    "cuisine": "North Indian Tandoor",
+    "price_range": "$$",
+    "rating": 4.6,
+    "description": "Vibrant local spot in Da Lat offering excellent tandoori grills and family thalis.",
+    "vietana_notes": "Run by a welcoming team. The butter naan and chicken tikka are hot favorites.",
+    "tags": [
+      "Tandoor Special",
+      "Friendly Service",
+      "Scenic Stop"
+    ],
+    "suitable_for": [
+      "Family",
+      "Groups",
+      "Solo Travelers"
+    ],
+    "google_maps_url": "https://maps.google.com/?q=IndiaGate+Indian+Restaurant+Dalat"
+  },
+  {
+    "id": "tanishq",
+    "name": "Tanishq Pure Veg Restaurant",
+    "type": "restaurant",
+    "city": "Ho Chi Minh City",
+    "cuisine": "Pure Vegetarian & Jain",
+    "price_range": "$$",
+    "rating": 4.8,
+    "description": "A strictly vegetarian kitchen serving pure veg and Jain customizations.",
+    "vietana_notes": "The absolute best choice for travelers with strict dietary rules. Conveniently located near Ben Thanh.",
+    "tags": [
+      "Pure Vegetarian",
+      "Jain Food Available",
+      "Gluten Free Options"
+    ],
+    "suitable_for": [
+      "Pure Vegetarians",
+      "Families",
+      "Elderly Travelers"
+    ],
+    "google_maps_url": "https://maps.google.com/?q=Tanishq+Pure+Veg+Restaurant+Saigon"
+  },
+  {
+    "id": "pranam-bharat",
+    "name": "Pranam Bharat Restaurant",
+    "type": "restaurant",
+    "city": "Ho Chi Minh City",
+    "cuisine": "North Indian Classics",
+    "price_range": "$$",
+    "rating": 4.6,
+    "description": "Spacious dining spot in Thao Dien catering to rich curries and oven-fresh tandoori breads.",
+    "vietana_notes": "Great vegetarian variety. Popular among expats in the District 2 enclave.",
+    "tags": [
+      "Vegetarian Friendly",
+      "Spacious",
+      "Outdoor Seating"
+    ],
+    "suitable_for": [
+      "Family",
+      "Groups",
+      "Expats"
+    ],
+    "google_maps_url": "https://maps.google.com/?q=Pranam+Bharat+Restaurant+Saigon"
+  },
+  {
+    "id": "dahi-handi",
+    "name": "Dahi Handi Restaurant",
+    "type": "restaurant",
+    "city": "Ho Chi Minh City",
+    "cuisine": "North & South Indian (Thalis)",
+    "price_range": "$$",
+    "rating": 4.5,
+    "description": "Known for traditional thalis and street food snacks near Ben Thanh Market.",
+    "vietana_notes": "Their lunch thali is one of the most authentic and affordable comfort meals in the city.",
+    "tags": [
+      "Vegetarian Friendly",
+      "Thali Special",
+      "Casual"
+    ],
+    "suitable_for": [
+      "Solo Travelers",
+      "Family",
+      "Budget Travelers"
+    ],
+    "google_maps_url": "https://maps.google.com/?q=Dahi+Handi+Restaurant+Saigon"
+  },
+  {
+    "id": "benaras",
+    "name": "Benaras Indian Restaurant & Club",
+    "type": "restaurant",
+    "city": "Ho Chi Minh City",
+    "cuisine": "North & South Indian",
+    "price_range": "$$$",
+    "rating": 4.7,
+    "description": "A premium, upscale venue serving authentic Indian recipes and signature cocktails.",
+    "vietana_notes": "Excellent premium dining setting suited for group events and luxury travelers. Highly recommended.",
+    "tags": [
+      "Vegetarian Friendly",
+      "Cocktail Bar",
+      "Luxury Setting"
+    ],
+    "suitable_for": [
+      "Groups",
+      "Couples",
+      "Corporate Meetings"
+    ],
+    "google_maps_url": "https://maps.google.com/?q=Benaras+Indian+Restaurant+Ho+Chi+Minh"
+  },
+  {
+    "id": "mi-quang-co-vien",
+    "name": "Mì Quảng Cô Viên",
+    "type": "restaurant",
+    "city": "Da Nang",
+    "cuisine": "Vietnamese",
+    "price_range": "$",
+    "rating": 4.8,
+    "description": "A humble, legendary spot serving the definitive bowl of Mi Quang.",
+    "vietana_notes": "One of our absolute favorite places and a must-try for first-time visitors.",
+    "tags": [
+      "Local Secret",
+      "Authentic"
+    ],
+    "suitable_for": [
+      "Solo Travelers",
+      "Couples",
+      "Foodies"
+    ],
+    "google_maps_url": "https://maps.google.com"
+  },
+  {
+    "id": "i-veg-1",
+    "name": "Paneer Butter Masala",
+    "type": "dish",
+    "category": "Indian Vegetarian",
+    "description": "Cottage cheese cubes cooked in a rich, creamy, and mildly sweet tomato gravy.",
+    "tags": [
+      "Indian",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "i-veg-2",
+    "name": "Dal Tadka",
+    "type": "dish",
+    "category": "Indian Vegetarian",
+    "description": "Yellow lentils cooked and tempered with ghee, cumin seeds, garlic, and whole red chilies.",
+    "tags": [
+      "Indian",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "i-veg-3",
+    "name": "Chole Bhature",
+    "type": "dish",
+    "category": "Indian Vegetarian",
+    "description": "A classic North Indian dish featuring spicy chickpea curry served with fluffy, deep-fried leavened bread.",
+    "tags": [
+      "Indian",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "i-veg-4",
+    "name": "Palak Paneer",
+    "type": "dish",
+    "category": "Indian Vegetarian",
+    "description": "Soft paneer cubes simmered in a smooth, vibrant green spinach puree spiced with garam masala.",
+    "tags": [
+      "Indian",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "i-veg-5",
+    "name": "Veg Biryani",
+    "type": "dish",
+    "category": "Indian Vegetarian",
+    "description": "Fragrant basmati rice layered and slow-cooked with mixed vegetables, saffron, and aromatic biryani spices.",
+    "tags": [
+      "Indian",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "i-veg-6",
+    "name": "Aloo Gobi",
+    "type": "dish",
+    "category": "Indian Vegetarian",
+    "description": "A comforting, dry curry made with potatoes (aloo), cauliflower (gobi), and Indian spices.",
+    "tags": [
+      "Indian",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "i-veg-7",
+    "name": "Rajma Chawal",
+    "type": "dish",
+    "category": "Indian Vegetarian",
+    "description": "A wholesome meal of red kidney beans cooked in a thick, spicy onion-tomato gravy, served over steamed rice.",
+    "tags": [
+      "Indian",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "i-veg-8",
+    "name": "Masala Dosa",
+    "type": "dish",
+    "category": "Indian Vegetarian",
+    "description": "A thin, crispy South Indian crepe made from fermented rice and lentil batter, filled with a spiced potato mixture.",
+    "tags": [
+      "Indian",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "i-veg-9",
+    "name": "Idli Sambar",
+    "type": "dish",
+    "category": "Indian Vegetarian",
+    "description": "Steamed, savory rice cakes served with a deeply flavorful and tangy lentil and vegetable stew.",
+    "tags": [
+      "Indian",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "i-veg-10",
+    "name": "Malai Kofta",
+    "type": "dish",
+    "category": "Indian Vegetarian",
+    "description": "Deep-fried potato and paneer dumplings served in a luxurious, creamy cashew and tomato gravy.",
+    "tags": [
+      "Indian",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "v-veg-1",
+    "name": "Phở Chay",
+    "type": "dish",
+    "category": "Vietnamese Vegetarian",
+    "description": "Vegetarian version of the iconic Vietnamese noodle soup, made with a rich mushroom and vegetable broth, served with fresh herbs.",
+    "tags": [
+      "Vietnamese",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "v-veg-2",
+    "name": "Bánh Mì Chay",
+    "type": "dish",
+    "category": "Vietnamese Vegetarian",
+    "description": "Crispy Vietnamese baguette filled with tofu, vegetarian pate, pickled carrots, daikon, cucumber, and fresh cilantro.",
+    "tags": [
+      "Vietnamese",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "v-veg-3",
+    "name": "Bún Chay",
+    "type": "dish",
+    "category": "Vietnamese Vegetarian",
+    "description": "Rice vermicelli noodle bowl topped with fried tofu, vegetarian spring rolls, fresh greens, and a soy-based dressing.",
+    "tags": [
+      "Vietnamese",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "v-veg-4",
+    "name": "Mì Quảng Chay",
+    "type": "dish",
+    "category": "Vietnamese Vegetarian",
+    "description": "Central Vietnamese turmeric noodles served with a small amount of rich vegetable broth, topped with rice crackers and peanuts.",
+    "tags": [
+      "Vietnamese",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "v-veg-5",
+    "name": "Gỏi Cuốn Chay",
+    "type": "dish",
+    "category": "Vietnamese Vegetarian",
+    "description": "Fresh vegetarian spring rolls wrapped in rice paper with tofu, vermicelli, and herbs, served with peanut sauce.",
+    "tags": [
+      "Vietnamese",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "v-veg-6",
+    "name": "Cơm Chay",
+    "type": "dish",
+    "category": "Vietnamese Vegetarian",
+    "description": "A Vietnamese vegetarian mixed rice plate, featuring assorted vegetable stir-fries and tofu dishes.",
+    "tags": [
+      "Vietnamese",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "v-veg-7",
+    "name": "Đậu Hũ Sốt Cà",
+    "type": "dish",
+    "category": "Vietnamese Vegetarian",
+    "description": "Fried tofu simmered in a savory and slightly sweet fresh tomato sauce.",
+    "tags": [
+      "Vietnamese",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "v-veg-8",
+    "name": "Vegetarian Hotpot",
+    "type": "dish",
+    "category": "Vietnamese Vegetarian",
+    "description": "A communal dining experience featuring a bubbling pot of savory mushroom broth and an array of fresh vegetables and tofu to cook.",
+    "tags": [
+      "Vietnamese",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "v-veg-9",
+    "name": "Lotus Root Salad",
+    "type": "dish",
+    "category": "Vietnamese Vegetarian",
+    "description": "Crispy, sweet, and tangy salad made with pickled lotus roots, carrots, and herbs, topped with crushed peanuts.",
+    "tags": [
+      "Vietnamese",
+      "Vegetarian"
+    ]
+  },
+  {
+    "id": "v-veg-10",
+    "name": "Mushroom Noodle Soup",
+    "type": "dish",
+    "category": "Vietnamese Vegetarian",
+    "description": "A comforting clear soup with mixed Asian mushrooms, glass noodles, and fresh coriander.",
+    "tags": [
+      "Vietnamese",
+      "Vegetarian"
+    ]
+  }
+]

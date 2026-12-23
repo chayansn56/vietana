@@ -7,7 +7,8 @@ import { trackEvent, handleLeadSuccess } from '../utils/analytics';
 import { getAttributionPayload } from '../utils/attribution';
 
 const MONTH_OPTIONS = [
-  'July 2026', 'August 2026', 'September 2026', 'October 2026', 'November 2026', 'December 2026',
+  'January 2027', 'February 2027', 'March 2027', 'April 2027', 'May 2027', 'June 2027',
+  'July 2027', 'August 2027', 'September 2027', 'October 2027', 'November 2027', 'December 2027',
   'January 2027', 'February 2027', 'March 2027', 'April 2027', 'May 2027', 'June 2027'
 ];
 
@@ -16,7 +17,7 @@ export default function InquiryForm({ onSuccess, isDrawer = false, onStart, mini
   const [formData, setFormData] = useState(() => {
     const defaultData = {
       name: '',
-      travelMonth: 'October 2026',
+      travelMonth: 'February 2027',
       travelers: '2 Travelers',
       phoneCode: '+91',
       phone: '',

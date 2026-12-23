@@ -1,0 +1,19 @@
+{
+  "name": "vietana-travel-assistant",
+  "version": "1.0.0",
+  "description": "Official VIETANA Vietnam Travel Assistant MCP Plugin — custom itineraries, verified tours, attractions, Indian/Jain dining, and quotation leads.",
+  "author": {
+    "name": "VIETANA Travel Operations",
+    "email": "vietana@vietana.com"
+  },
+  "keywords": [
+    "vietnam",
+    "travel",
+    "mcp",
+    "itinerary",
+    "tours",
+    "tickets",
+    "jain",
+    "vegetarian"
+  ]
+}

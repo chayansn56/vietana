@@ -286,7 +286,7 @@ const PDFCustomizerModal: React.FC<PDFCustomizerModalProps> = ({ isOpen, onClose
           
           <div class="footer-branding">
             Thank you for planning your journey with VIETANA. We look forward to hosting you in Vietnam.<br />
-            © 2026 VIETANA Co., Ltd. All Rights Reserved.
+            © 2026–2027 VIETANA Co., Ltd. All Rights Reserved.
           </div>
 
           <!-- Trigger build with updated Vercel Git connection -->
@@ -338,7 +338,7 @@ const PDFCustomizerModal: React.FC<PDFCustomizerModalProps> = ({ isOpen, onClose
             <label className="text-xs font-semibold text-brand-green dark:text-white/80">Travel Dates</label>
             <Input
               type="text"
-              placeholder="e.g. July 15 - July 22, 2026"
+              placeholder="e.g. Feb 15 - Feb 22, 2027"
               value={travelDates}
               onChange={(e) => setTravelDates(e.target.value)}
               className="px-4 py-2.5 rounded-lg border border-black/10 dark:border-sky-500/20 text-sm outline-none text-gray-800 bg-white dark:text-white dark:bg-[#162033]"

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vietana-gateway": {
+      "command": "node",
+      "args": ["server.js"]
+    }
+  }
+}

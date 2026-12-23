@@ -226,7 +226,7 @@ const ExperienceDetailsPopup: React.FC<ExperienceDetailsPopupProps> = ({
                       {isFree ? 'FREE TO VISIT' : experience.pricing.displayPrice}
                     </h4>
                     <span className="text-[8px] text-gray-400 font-light block">
-                      Last Verified: July 2026. Rate is subject to date fluctuations.
+                      Last Verified: December 2026. Rate is subject to date fluctuations.
                     </span>
                   </div>
 

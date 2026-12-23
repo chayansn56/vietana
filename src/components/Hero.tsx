@@ -29,7 +29,8 @@ const DEPARTURE_CITIES = [
 ];
 
 const MONTH_OPTIONS = [
-  'July 2026', 'August 2026', 'September 2026', 'October 2026', 'November 2026', 'December 2026',
+  'January 2027', 'February 2027', 'March 2027', 'April 2027', 'May 2027', 'June 2027',
+  'July 2027', 'August 2027', 'September 2027', 'October 2027', 'November 2027', 'December 2027',
   'January 2027', 'February 2027', 'March 2027', 'April 2027', 'May 2027', 'June 2027'
 ];
 
@@ -85,7 +86,7 @@ const Hero: React.FC<HeroProps> = ({ onOpenMagic }) => {
   // Quick form states
   const [fromCity, setFromCity] = useState('Delhi (DEL)');
   const [goingTo, setGoingTo] = useState('Vietnam');
-  const [travelMonth, setTravelMonth] = useState('October 2026');
+  const [travelMonth, setTravelMonth] = useState('February 2027');
   const [travelers, setTravelers] = useState('2 Travelers');
   const [whatsappNumber, setWhatsappNumber] = useState('');
   const [countryCode, setCountryCode] = useState('+91');

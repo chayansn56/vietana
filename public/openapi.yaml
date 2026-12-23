@@ -1,0 +1,429 @@
+openapi: 3.1.0
+info:
+  title: VIETANA AI Travel Gateway API
+  description: Official OpenAPI 3.1 Gateway providing ChatGPT with access to verified VIETANA Vietnam destinations, tours, attractions, packages, dietary concierge, trip estimation, and customer inquiry management.
+  version: 1.0.0
+servers:
+  - url: https://vietana.com
+    description: Production Environment
+  - url: http://localhost:3000
+    description: Local / Staging Development
+
+security:
+  - GatewayAuth: []
+
+paths:
+  /api/v1/destinations:
+    get:
+      operationId: search_destinations
+      summary: Search supported Vietnam destinations
+      description: Search VIETANA's 14 core supported destinations by city name, region, or travel season.
+      parameters:
+        - name: query
+          in: query
+          description: Destination name or keyword (e.g., 'Hanoi', 'beach')
+          schema:
+            type: string
+        - name: region
+          in: query
+          description: Geographic region filter
+          schema:
+            type: string
+            enum: [North, Central, South, ALL]
+        - name: season
+          in: query
+          description: Preferred month or season (e.g., 'October', 'Mar - May')
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Successfully retrieved destinations
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success: { type: boolean }
+                  data:
+                    type: object
+                    properties:
+                      total: { type: integer }
+                      destinations:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            name: { type: string }
+                            best_time_to_visit: { type: string }
+                            description: { type: string }
+
+  /api/v1/tours:
+    get:
+      operationId: search_tours
+      summary: Search tours and day experiences
+      description: Search verified VIETANA tours by destination, category, duration, or dietary requirements.
+      parameters:
+        - name: id
+          in: query
+          description: Specific tour ID or slug for direct lookup (e.g. 'hanoi-city-highlights')
+          schema:
+            type: string
+        - name: destination
+          in: query
+          description: Destination city (e.g., 'Hanoi', 'Da Nang', 'Ninh Binh')
+          schema:
+            type: string
+        - name: category
+          in: query
+          description: e.g., 'City Tour', 'Day Trip', 'Cruise', 'Culture', 'Transfer'
+          schema:
+            type: string
+        - name: duration
+          in: query
+          description: Duration filter
+          schema:
+            type: string
+            enum: [half_day, full_day, evening, multi_day, ALL]
+        - name: dietary
+          in: query
+          description: Dietary suitability filter
+          schema:
+            type: string
+            enum: [vegetarian, jain, any]
+        - name: query
+          in: query
+          description: Free text keyword search
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Matching tours list
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success: { type: boolean }
+                  data:
+                    type: object
+                    properties:
+                      total: { type: integer }
+                      tours:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            id: { type: string }
+                            title: { type: string }
+                            destination: { type: string }
+                            duration: { type: string }
+                            highlights: { type: array, items: { type: string } }
+                            pricing:
+                              type: object
+                              properties:
+                                retail_price_vnd: { type: number }
+                                retail_price_inr: { type: number }
+                                price_status: { type: string, example: "published_vietana_price" }
+
+  /api/v1/attractions:
+    get:
+      operationId: search_attractions
+      summary: Search verified attraction and theme park tickets
+      description: Query 228 verified tickets (Sun World, VinWonders, cable cars, water parks) with retail VND & INR rates.
+      parameters:
+        - name: id
+          in: query
+          description: Specific product ID (e.g., 'VN-BA-NA-001')
+          schema:
+            type: string
+        - name: destination
+          in: query
+          description: City (e.g. 'Da Nang', 'Phu Quoc', 'Sapa')
+          schema:
+            type: string
+        - name: venue
+          in: query
+          description: Attraction venue (e.g. 'Sun World Ba Na Hills')
+          schema:
+            type: string
+        - name: productType
+          in: query
+          description: Ticket type (e.g. 'Cable Car', 'Theme Park', 'Water Park', 'Combo')
+          schema:
+            type: string
+        - name: query
+          in: query
+          description: Search term
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Matching ticket products
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success: { type: boolean }
+                  data:
+                    type: object
+                    properties:
+                      total: { type: integer }
+                      tickets:
+                        type: array
+                        items:
+                          type: object
+                          properties:
+                            product_id: { type: string }
+                            venue: { type: string }
+                            product_name: { type: string }
+                            destination: { type: string }
+                            pricing:
+                              type: object
+                              properties:
+                                adult_price_vnd: { type: number }
+                                adult_price_inr: { type: number }
+                                child_price_vnd: { type: number }
+                                child_price_inr: { type: number }
+                                price_status: { type: string, example: "published_vietana_price" }
+
+  /api/v1/packages:
+    get:
+      operationId: search_packages
+      summary: Search pre-built multi-day packages
+      description: Query 81 curated multi-day packages by duration, destinations, category, or Jain/veg suitability.
+      parameters:
+        - name: id
+          in: query
+          description: Direct package ID lookup (e.g. 'vietnam-highlights-express')
+          schema:
+            type: string
+        - name: duration_days
+          in: query
+          description: Trip duration in days (e.g., 5, 6, 8, 10)
+          schema:
+            type: integer
+        - name: destination
+          in: query
+          description: City covered in routing (e.g. 'Hanoi')
+          schema:
+            type: string
+        - name: category
+          in: query
+          description: e.g. 'First Time in Vietnam', 'Honeymoons & Romance'
+          schema:
+            type: string
+        - name: isJainVegFriendly
+          in: query
+          description: Filter for strictly Jain and vegetarian vetted packages
+          schema:
+            type: boolean
+      responses:
+        '200':
+          description: Matching curated packages
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success: { type: boolean }
+                  data:
+                    type: object
+                    properties:
+                      total: { type: integer }
+                      packages: { type: array, items: { type: object } }
+
+  /api/v1/food:
+    get:
+      operationId: search_food
+      summary: Search Indian and vegetarian dining
+      description: Search verified Indian, Jain, and vegetarian restaurants and dishes across Vietnamese cities.
+      parameters:
+        - name: city
+          in: query
+          description: City (e.g. 'Hanoi', 'Ho Chi Minh City', 'Da Nang', 'Hoi An')
+          schema:
+            type: string
+        - name: dietary_type
+          in: query
+          description: Dietary filter
+          schema:
+            type: string
+            enum: [jain, pure_veg, vegetarian, indian, any]
+        - name: price_range
+          in: query
+          description: Price tier ('$', '$$', '$$$', '$$$$')
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Food items and restaurants list
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success: { type: boolean }
+                  data:
+                    type: object
+                    properties:
+                      total: { type: integer }
+                      items: { type: array, items: { type: object } }
+
+  /api/v1/itinerary/build:
+    post:
+      operationId: create_itinerary
+      summary: Deterministically build a custom itinerary
+      description: Assemble a verified day-by-day plan using VIETANA catalog tours, child-safety rules, and dietary mappings.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [duration_days, destinations]
+              properties:
+                duration_days: { type: integer, minimum: 1, maximum: 21, example: 6 }
+                travellers:
+                  type: object
+                  properties:
+                    adults: { type: integer, default: 2 }
+                    children: { type: integer, default: 0 }
+                destinations:
+                  type: array
+                  items: { type: string }
+                  example: ["Hanoi", "Halong Bay", "Ninh Binh"]
+                travel_style:
+                  type: string
+                  enum: [budget, comfort, premium, luxury]
+                  default: comfort
+                dietary_preference:
+                  type: string
+                  enum: [all, vegetarian, jain]
+                  default: all
+                pace:
+                  type: string
+                  enum: [relaxed, balanced, intensive]
+                  default: balanced
+      responses:
+        '200':
+          description: Structured itinerary days and verified product IDs
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success: { type: boolean }
+                  data:
+                    type: object
+                    properties:
+                      itinerary_title: { type: string }
+                      duration_days: { type: integer }
+                      destinations: { type: array, items: { type: string } }
+                      applied_business_rules: { type: array, items: { type: object } }
+                      days: { type: array, items: { type: object } }
+                      estimated_pricing: { type: object }
+                      booking_status: { type: string, example: "draft_custom_itinerary" }
+                      requires_confirmation: { type: boolean, example: true }
+
+  /api/v1/pricing/estimate:
+    post:
+      operationId: calculate_trip_estimate
+      summary: Calculate itemized trip budget estimate
+      description: Calculate itemized trip cost in INR based on VIETANA standard tariffs for flights, hotels, meals, transfers, and visas.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [duration_days, pax_adults, travel_style, destinations]
+              properties:
+                duration_days: { type: integer, minimum: 1, maximum: 30, example: 6 }
+                pax_adults: { type: integer, minimum: 1, example: 2 }
+                pax_children: { type: integer, default: 0 }
+                travel_style:
+                  type: string
+                  enum: [budget, comfort, premium, luxury]
+                  example: comfort
+                destinations:
+                  type: array
+                  items: { type: string }
+                  example: ["Hanoi", "Ninh Binh"]
+                flight_type:
+                  type: string
+                  enum: [round, oneway, none]
+                  default: round
+                visa_type:
+                  type: string
+                  enum: [single, multiple, none]
+                  default: single
+                food_preference:
+                  type: string
+                  enum: [all, vegetarian, jain]
+                  default: all
+      responses:
+        '200':
+          description: Ballpark budget estimate breakdown
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success: { type: boolean }
+                  data:
+                    type: object
+                    properties:
+                      price_status: { type: string, example: "budget_estimate" }
+                      requires_confirmation: { type: boolean, example: true }
+                      currency: { type: string, example: "INR" }
+                      estimated_total_range:
+                        type: object
+                        properties:
+                          min_inr: { type: number }
+                          max_inr: { type: number }
+                      per_person_inr: { type: number }
+                      breakdown: { type: array, items: { type: object } }
+
+  /api/v1/inquiry:
+    post:
+      operationId: create_customer_inquiry
+      summary: Submit customer inquiry to VIETANA CRM
+      description: Ingests travel lead into VIETANA Supabase CRM, alerts operations desk, and generates a WhatsApp handoff link.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name, phone, travel_dates]
+              properties:
+                name: { type: string, example: "Rohit Mehta" }
+                phone: { type: string, example: "+919820112345" }
+                email: { type: string, format: email, example: "rohit@example.com" }
+                travel_dates: { type: string, example: "November 2026" }
+                travelers_count: { type: string, example: "2 Adults" }
+                summary_message: { type: string, example: "6-day Hanoi + Halong Bay Jain Comfort Tour" }
+                estimated_budget_inr: { type: number, example: 98000 }
+      responses:
+        '200':
+          description: Lead successfully logged
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success: { type: boolean }
+                  data:
+                    type: object
+                    properties:
+                      lead_id: { type: string }
+                      status: { type: string, example: "inquiry_received" }
+                      whatsapp_handoff_url: { type: string }
+
+components:
+  securitySchemes:
+    GatewayAuth:
+      type: apiKey
+      in: header
+      name: X-VIETANA-GATEWAY-KEY
